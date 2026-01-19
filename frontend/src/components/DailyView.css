@@ -1,0 +1,143 @@
+.daily-view {
+  width: 100%;
+}
+
+.daily-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.date-navigation {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.date-navigation h2 {
+  color: #333;
+  font-size: 1.5rem;
+  min-width: 250px;
+}
+
+.nav-btn {
+  padding: 8px 16px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #5568d3;
+}
+
+.date-picker {
+  padding: 8px 12px;
+  border: 2px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.date-picker:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.calories-summary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-size: 1.1rem;
+}
+
+.calories-summary strong {
+  font-size: 1.3rem;
+}
+
+.loading,
+.error,
+.no-meals {
+  text-align: center;
+  padding: 40px 20px;
+  color: #666;
+}
+
+.error {
+  color: #c33;
+  background: #fee;
+  border-radius: 8px;
+}
+
+.no-meals .hint {
+  font-size: 0.9rem;
+  color: #999;
+  margin-top: 10px;
+}
+
+.meals-container {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.meal-type-section {
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 20px;
+}
+
+.meal-type-section:last-child {
+  border-bottom: none;
+}
+
+.meal-type-header {
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #667eea;
+}
+
+.meal-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 15px;
+}
+
+.no-meals-type {
+  color: #999;
+  font-style: italic;
+  padding: 10px;
+}
+
+@media (max-width: 768px) {
+  .daily-header {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .date-navigation {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .date-navigation h2 {
+    text-align: center;
+    min-width: auto;
+  }
+
+  .meal-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
